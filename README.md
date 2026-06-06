@@ -106,7 +106,3 @@ Mengatur target frame rate dan VSync agar gameplay terasa stabil.
 - Menambahkan leaderboard lokal.
 - Menambahkan menu pause.
 - Menambahkan build release untuk Windows.
-
-## Lisensi
-
-Belum ada lisensi yang ditentukan. Tambahkan file `LICENSE` jika project ini akan dibagikan secara publik.
